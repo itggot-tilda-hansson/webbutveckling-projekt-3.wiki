@@ -1,5 +1,8 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
+### 19-03-14
+Idag har jag gjort ändringar på min startsida så som att lägga in text i text divn och en "lägg till i varukorgen" knapp samt en "antal" knapp på text divn. Har även gjort färdigt min nav då jag har gjort en lista med olika rubriker och en kryss ikon som jag lyckades att använda js så att det går att trycka fram menyn och trycka bort den. Har idag även skapat både en kundvagn.html och en bilder.html. Problem som jag har stött på idag är att centrera text i en box och centrera div i div men lyckades tillslut med det. Ett till problem som jag har haft är att jag ska kunna trycka på en knapp så att en div ska kunna komma upp under alltså att om man trycker på "lägg till i varukorg" så ska knappen "antal" komma upp under vilket jag idag inte lyckades med. Nästa vecka ska jag fortsätta med js och fortsätta med mina andra sidor samt lägga in både text och bilder på första sidan och länka kundvagn ikonen till kundvagn sidan.
+
 ### 19-03-07
 
 Idag har jag fortsatt att skissa mina skisser till både mobil och webb. När jag blev färdig med dessa började jag att skriva lite kod. Har börjat med min startsida där jag har gjort en header och där jag la in en ikon till menyn sedan har jag gjort en box där jag sedan ska lägga in en bild på äpplen. Under den boxen gjorde jag fler divar där jag kommer att lägga in både bild och text. För att centrera dessa använde jag mig av margin auto. Ett av problemen som jag har träffat på idag är med min ikon då den inte vill bli större då jag testade att ändra size och font-size på den men inget av det fungerade. Nästa vecka ska jag börja med att lägga in bilder och text men även försöka lösa problemet med ikonerna.
