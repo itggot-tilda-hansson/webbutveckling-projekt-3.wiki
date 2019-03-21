@@ -1,5 +1,9 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
+### 19-03-21 
+Idag har jag nästan gjort klart min startsida på min mobilversion och fortsatt på min webbversion. I den har jag ändrat min nav så att den ligger under min header och att den inte är gömd och la dessa i en vågrätt rad och ta bort punkterna innan varje rubrik genom att sätta list-style: none;. Har även tagit bort ikoner som bara ska finnas på mobil och inte desktop genom att sätta id på det ikonor som jag vill ta bort och sätta visibility: hidden;. Har idag även satt ett grid på min main del på startsidan på min desktop version så att bilderna lägger sig på vänstersidan och textrutorna ligger på högersidan och inte efter varandra. Idag har jag även börjar med min sida med bilder men har inte kommit så långt än så det är det jag ska göra nästa vecka. Det som gick mindre bra idag är att mitt grid inte fungerade till en början och detta kunde jag lösa med att jag tillslut kom på att sätta display:grid; 
+
+
 ### 19-03-16
 Idag har jag lagt in bilder på äpplen och tillhörande text. Har använt mig av ps för att göra bilderna till rätt storlek och att det är vit bakgrund. Har även lyckas med min js så att om jag trycker på en knapp så kommer det upp en ruta under. Hade väldigt mycket problem med att få detta att fungera och det var svårt att få rätt knapp att fungera så jag fick göre en funktion till varje knapp och sätta id på knapparna. En sak som jag inte har löst är att knappen ligger "över" headern om man scrollar ner. Har försökt att lösa detta genom att använda mig av z-index men har inte riktigt löst det än. Har även börjat lite med min webbversion av sidan och gjort en synlig meny. Nästa gång vill jag fixa "antal" knappen så att man han skriva in siffror där och fortsätt med varukorg sidan och webbversionen. Även lägga in de två resterande bilder. 
 
