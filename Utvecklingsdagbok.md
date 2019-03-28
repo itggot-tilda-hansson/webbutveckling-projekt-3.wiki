@@ -1,5 +1,15 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
+### 19-03-29
+Vad blev jag stoltast över?
+Vad var svårast?
+Vilka förbättringar kan jag göra?
+
+
+### 19-03-28
+Idag har jag ändrat på min sidan där jag kommer att ha bilder. Har både gjort det på mobil och på desktop men är inte riktigt färdig för desktop då dessa ska ligga i mitten av sidan vilket de just nu inte gör. Har idag även börjat på min kundvangnsida men hade en del problem då jag vill ha en div med till vänster sida ska stå äpplets namn medans till höger ska det stå pris för äpplet. Får kanske lösa detta genom att sätta ett grid i varje div så att det ska fungerar. Nästa gång ska jag fortsätta på min kundvangn, ändra sidan med bilder och lägga till äpplets namn och pris. Om tiden räcket till ska jag försöka ändra antals knappen på min startsida som just nu inte ser ut som jag vill. En till sak att göra är att ändra header bilden på min desktop version då den är för liten just nu tycker jag.
+
+
 ### 19-03-21 
 Idag har jag nästan gjort klart min startsida på min mobilversion och fortsatt på min webbversion. I den har jag ändrat min nav så att den ligger under min header och att den inte är gömd och la dessa i en vågrätt rad och ta bort punkterna innan varje rubrik genom att sätta list-style: none;. Har även tagit bort ikoner som bara ska finnas på mobil och inte desktop genom att sätta id på det ikonor som jag vill ta bort och sätta visibility: hidden;. Har idag även satt ett grid på min main del på startsidan på min desktop version så att bilderna lägger sig på vänstersidan och textrutorna ligger på högersidan och inte efter varandra. Idag har jag även börjar med min sida med bilder men har inte kommit så långt än så det är det jag ska göra nästa vecka. Det som gick mindre bra idag är att mitt grid inte fungerade till en början och detta kunde jag lösa med att jag tillslut kom på att sätta display:grid; 
 
