@@ -2,15 +2,16 @@ Welcome to the webbutveckling-projekt-3 wiki!
 
 ### 19-03-29
 
-## Vad blev jag stoltast över?
+#### Vad blev jag stoltast över?
 
 Vet inte riktigt vad jag är stoltast över men är mer stolt över detta projekt än va jag blev under projekt 2
 
-Vad var svårast?
+####Vad var svårast?
 
 Det som har varit svårast är CSS, då den inte alltid gör som jag vill och så som jag tänker mig att det ska se ut.
 
-Vilka förbättringar kan jag göra?
+####Vilka förbättringar kan jag göra?
+
 Skulle kunna göra att det blir lite mer enhetsanpassat på vissa delsidor. 
 
 ### 19-03-28
