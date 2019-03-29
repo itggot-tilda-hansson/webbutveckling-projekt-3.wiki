@@ -2,9 +2,13 @@ Welcome to the webbutveckling-projekt-3 wiki!
 
 ### 19-03-29
 Vad blev jag stoltast över?
+Vet inte riktigt vad jag är stoltast över men är mer stolt över detta projekt än va jag blev under projekt 2
 Vad var svårast?
+Det som har varit svårast är CSS då den inte 
 Vilka förbättringar kan jag göra?
 
+### 19-03-28
+Idag har det varit sista dagen för att arbeta med detta projekt så idag har jag jobbat med de saker som var kvar att göra som att till exempel fixa min kundvagns sida som jag hade problem med igår men jag löste detta genom att lägga en två divar i en div då jag vill att det först ska stå namnet på äpplet man ska köpa och sedan längst till höger ska det ligga priset på just de äpplet. Men jag löste detta genom att göra ett grid i varje låda och det fungerade. Har idag även lagt till namn och pris på alla äpplen på startsidan. En sista sak som jag har försökt att göra idag är att göra min ikon som är i form av en kundvangd till en länk så att om man trycket på den ska man komma till sidan varukorgen men som sakt fick jag inte det att fungera. Hade även planerat att ändra på min "antal" knapp så att det ska se ut att man ska kunna trycka på pilar upp och ner men fick inte det att fungera så som det ser ut på min skiss men aaja. 
 
 ### 19-03-28
 Idag har jag ändrat på min sidan där jag kommer att ha bilder. Har både gjort det på mobil och på desktop men är inte riktigt färdig för desktop då dessa ska ligga i mitten av sidan vilket de just nu inte gör. Har idag även börjat på min kundvangnsida men hade en del problem då jag vill ha en div med till vänster sida ska stå äpplets namn medans till höger ska det stå pris för äpplet. Får kanske lösa detta genom att sätta ett grid i varje div så att det ska fungerar. Nästa gång ska jag fortsätta på min kundvangn, ändra sidan med bilder och lägga till äpplets namn och pris. Om tiden räcket till ska jag försöka ändra antals knappen på min startsida som just nu inte ser ut som jag vill. En till sak att göra är att ändra header bilden på min desktop version då den är för liten just nu tycker jag.
